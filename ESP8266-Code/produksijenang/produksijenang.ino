@@ -12,11 +12,11 @@
 #include <Servo.h>
 
 //*************************************************************************//
-const char *wifi_ssid = "Robotasia";              // nama wifi
-const char *wifi_password = "123456789";  // sandi wifi
+const char *wifi_ssid = "...........";              // nama wifi
+const char *wifi_password = "...............";  // sandi wifi
 //*************************************************************************//
-const char *IP_HOST = "192.168.100.15";  // IP Address server
-String PROJECT_API_KEY = "iqbal"; 
+const char *IP_HOST = ".............";  // IP Address server
+String PROJECT_API_KEY = "............."; 
 //*************************************************************************//
 unsigned long lastMillis = 0;
 //*************************************************************************//
@@ -259,7 +259,7 @@ void printWelcome() {
   lcd.setCursor(0, 0);
   lcd.print("   By :    ");
   lcd.setCursor(0, 1);
-  lcd.print("Iqbal Satrio Y. ");
+  lcd.print("Alif Najih");
   delay(1500);
   lcd.clear();
   lcd.setCursor(0, 0);
